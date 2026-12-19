@@ -1,0 +1,20 @@
+# 迁移过程产物，不应入库
+work/
+*.log
+*.old-*
+MIGRATION_DONE.flag
+migration.lock
+map.txt
+old_list.txt
+
+# 测试夹具
+_fx/
+fx_driver.ps1
+dbg_driver.ps1
+
+# 系统与编辑器
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
